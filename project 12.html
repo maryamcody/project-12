@@ -1,0 +1,112 @@
+<html>
+    <head>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: #fffaf3;
+            color: #333;
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+               margin-bottom: 20px;
+               font-family: Georgia, serif;
+        }
+        .menu-section{
+            max-width: 800px;
+            margin: auto;
+        }
+       /* sticky category header*/
+       .category{
+        position: sticky;
+        top:0;
+        background: #fff8e7;
+        padding: 10px;
+        font-size: 1.2em;
+        font-weight: bold;
+        border-radius: 2px solid #f4d06f;
+       }
+       /*Food card container*/
+       .food-card{
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        margin: 15px 0;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        position: relative; /*Needed for absolute children*/
+       }
+    /*Relative:slightiy shifted image*/
+    .food-image{
+        position: relative;
+        top: -4px;
+        left: -4px;
+        width: 50%;
+        display: block;
+    }
+       /*Absolute:price tag*/
+       .price-tag{
+        position: absolute;
+        bottom: 10px;
+        background: #f4d06f;
+        color: #000;
+        padding: 5px 10px;
+       font-weight:bold;
+       border-radius: 50px;
+       }
+       /*Z-index:special ribbon: 8px */
+       .special{
+        position: absolute;
+        top: 10px;
+        left: -20px;
+        background: #e63946;
+        color: #fff;
+        padding: 5px 30px;
+        font-weight: bold;
+        transform: rotate(-20px);
+        z-index: 5;
+       }
+       /*Floating fixed button*/
+       .order-now{
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 15px 25px;
+        background: #06d6a0;
+        border-radius: 50px;
+        font-size: 1.1em;
+       font-weight: bold;
+       cursor: pointer;
+       box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+       }
+       
+    </style>
+    </head>
+    <body>
+      <h1>RESTUARANT MENU</h1>
+      <div class="menu-section">
+        <div class="category">Burgers</div>
+        <div class="food-card">
+            <span class="special">special</span> 
+            ,<img src="https://www.recipetineats.com/tachyon/2022/08/Stack-of-cheeseburgers.jpg" 
+            class="food-image" alt="cheese Burger">
+            <span class="price-tag">$8.99</span>
+        </div>
+        <div class="category">Pizzas</div>
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHoML_RWrNhS3xbZNeWhpj9jjsyG7Ex-43aw&s" 
+            class="food-image" alt="pepperoni pizza">
+            <span class="price-tag">$12.99</span>
+            
+        </div>
+        <div class="food-card">
+            <span class="special">special</span>
+            <img src="https://s.lightorangebean.com/media/20240914161537/Ultimate-Veggie-Delight-Sandwich_-done.png"
+            class="food-image" alt="Veggie Ultimate-Veggie-Delight-Sandwich_-done">
+            <span class="price-tag">$10.50</span>
+        </div>
+      </div>
+    <!--Fixed floating botton-->
+    <div class="order-now">🛒Order-now</div>
+    </body>
+</html>                 
